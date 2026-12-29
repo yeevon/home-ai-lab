@@ -1,5 +1,7 @@
 # home-ai-lab
 
+> **Work in progress, currently paused.** The self-hosted web search described below works. Agent audit logging and local model evaluation are planned but not built yet; see the [epic overview](#epic-overview).
+
 A home AI lab with a working, self-hosted web search service connected to Cline over the local network.
 
 **Current status:** Docker is installed on the Ubuntu XPS server. SearXNG and its MCP server run in Docker, their ports are published for LAN access, and Cline is configured to use the remote MCP endpoint. Search and page reading have been verified.
